@@ -104,6 +104,10 @@ services:
   # ==========================================
   # Single-Zone Service Aliases (Reverse defaults to false)
   # ==========================================
+  - name: "agent-bus"
+    zones: ["srv.gentoomaniac.net"]
+    type: "A"
+    value: "10.1.1.20"
   - name: "azeroth"
     zones: ["srv.gentoomaniac.net"]
     type: "A"
