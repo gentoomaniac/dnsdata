@@ -15,6 +15,7 @@ agent-bus    IN  A   10.1.1.20
 auth         IN  A   10.1.1.19
 arch         IN  A   10.1.1.19
 azeroth      IN  A   10.1.1.64
+db           IN  A   10.1.1.57
 forgejo      IN  A   10.1.1.20
 git          IN  A   10.1.1.20
 grafana      IN  A   10.1.1.57
