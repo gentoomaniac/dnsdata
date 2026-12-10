@@ -50,4 +50,5 @@ trilium      IN  A   10.1.1.20
 unifi        IN  A   10.1.1.19
 usg          IN  A   10.1.1.1
 vault        IN  A   10.1.1.59
+vaultwarden  IN  A   10.1.1.59
 youtube-dl   IN  A   10.1.1.3
